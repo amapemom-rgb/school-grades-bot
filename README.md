@@ -1,5 +1,15 @@
 # Контроль школьных оценок — Google Таблица + Telegram-бот
 
+> **EN — Problem → Solution → Result**
+> - **Problem:** a parent has to notice low grades in time, find out why, and make sure a retake is actually scheduled and passed — otherwise problems pile up unnoticed until the end of the term.
+> - **Solution:** a school grade control system built with AI assistants on a Google Sheet, Apps Script and a Telegram bot: a low grade triggers a question to the child in the family group, the child explains the topic and reason and picks a retake date, reminders go out before the retake, and parents are notified if the retake is not passed or no date is set.
+> - **Result:** every low grade gets a reason, a retake plan and a follow-up, and parents see changes in the grade journal without checking it by hand. In use since September 2026.
+>
+> **RU — Задача → Решение → Результат**
+> - **Задача:** родителю нужно вовремя заметить низкую оценку, понять причину и проследить, что пересдача назначена и сдана, — иначе проблемы копятся незаметно до конца четверти.
+> - **Решение:** система контроля школьных оценок, собранная с помощью ИИ-ассистентов на Google Таблице, Apps Script и Telegram-боте: низкая оценка запускает вопрос ребёнку в семейной группе, ребёнок объясняет тему и причину и выбирает дату пересдачи, перед пересдачей приходит напоминание, а если пересдача не сдана или дата не назначена — бот зовёт родителей.
+> - **Результат:** у каждой низкой оценки есть причина, план пересдачи и контроль, а родители видят изменения журнала без ручной проверки. Работает с сентября 2026 года.
+
 Весь код живёт **внутри Google Таблицы** (Расширения → Apps Script), одним файлом `Code.gs`.
 Внешнего сервера нет. Работает с сентября 2026 года, версия развёртывания 7.
 
